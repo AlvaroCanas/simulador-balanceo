@@ -1,0 +1,7 @@
+simpy==4.1.2
+streamlit>=1.65
+streamlit-flow-component==1.6.1
+plotly
+numpy
+pandas
+scipy
