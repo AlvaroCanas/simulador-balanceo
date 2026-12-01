@@ -5,14 +5,18 @@ como en Arena, y simular qué pasa cuando se caen.
 
 ## Instalación y uso
 
+Requiere **Python 3.10 o posterior**; recomendamos **Python 3.12**, la versión con la
+que trabajamos. Se ha probado con 3.10, 3.12 y 3.13.
+
 Con `uv`, desde esta carpeta:
 
+    uv venv --python 3.12
     uv pip install -r requirements.txt
     uv run streamlit run app.py
 
 Sin `uv` (Windows):
 
-    py -m venv .venv
+    py -3.12 -m venv .venv
     .venv\Scripts\python -m pip install -r requirements.txt
     .venv\Scripts\python -m streamlit run app.py
 
